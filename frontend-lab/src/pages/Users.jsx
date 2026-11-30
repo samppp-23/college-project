@@ -20,29 +20,22 @@ export default function Users() {
   );
 
   return (
-    <section className="page">
-      <div className="page-heading">
-        <div>
-          <div className="eyebrow">Team directory</div>
-          <h1>Users</h1>
-        </div>
-        <span className="viewport-pill">{viewportWidth}px viewport</span>
-      </div>
-      <label className="search-field">
-        <span>Search users</span>
+    <section>
+      <h1>Users</h1>
+      <p>Viewport width: {viewportWidth}px</p>
+      <label>
+        Search users{" "}
         <input
           value={search}
           onChange={(event) => setSearch(event.target.value)}
           placeholder="Name, role, or email"
         />
       </label>
-      <div className="user-list">
+      <div>
         {filtered.map((user) => (
           <UserCard key={user.id} user={user} />
         ))}
-        {filtered.length === 0 && (
-          <p className="empty-state">No users match “{search}”.</p>
-        )}
+        {filtered.length === 0 && <p>No users match "{search}".</p>}
       </div>
     </section>
   );

@@ -15,12 +15,11 @@ export default function Login() {
   };
 
   return (
-    <section className="page auth-page">
-      <form className="auth-card" onSubmit={handleSubmit}>
-        <div className="eyebrow">Welcome back</div>
+    <section>
+      <form onSubmit={handleSubmit}>
         <h1>Sign in</h1>
         <label>
-          Email
+          Email{" "}
           <input
             type="email"
             value={email}
@@ -30,7 +29,7 @@ export default function Login() {
           />
         </label>
         <label>
-          Password
+          Password{" "}
           <input
             type="password"
             value={password}
@@ -39,9 +38,7 @@ export default function Login() {
             placeholder="••••••••"
           />
         </label>
-        <button className="button primary" type="submit">
-          Continue
-        </button>
+        <button type="submit">Continue</button>
       </form>
     </section>
   );

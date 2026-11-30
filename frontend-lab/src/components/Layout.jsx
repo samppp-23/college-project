@@ -7,39 +7,25 @@ export default function Layout() {
   const { user, logout } = useAuth();
 
   return (
-    <div className="app-shell">
-      <header className="topbar">
-        <NavLink className="brand" to="/" aria-label="Frontend Lab home">
-          <span className="brand-mark">F</span>
-          <span>Frontend Lab</span>
-        </NavLink>
-        <nav className="nav-links" aria-label="Primary navigation">
+    <>
+      <header>
+        <nav>
           <NavLink to="/">Home</NavLink>
           <NavLink to="/users">Users</NavLink>
           {user && <NavLink to="/profile">Profile</NavLink>}
-        </nav>
-        <div className="nav-actions">
           {user ? (
-            <button className="button ghost" onClick={logout}>
-              Logout ({user.name})
-            </button>
+            <button onClick={logout}>Logout ({user.name})</button>
           ) : (
-            <NavLink className="button ghost" to="/login">
-              Login
-            </NavLink>
+            <NavLink to="/login">Login</NavLink>
           )}
-          <button
-            className="icon-button"
-            onClick={toggle}
-            aria-label="Toggle theme"
-          >
-            {theme === "dark" ? "☀" : "◐"}
+          <button onClick={toggle} aria-label="Toggle theme">
+            {theme === "dark" ? "☀️" : "🌙"}
           </button>
-        </div>
+        </nav>
       </header>
       <main>
         <Outlet />
       </main>
-    </div>
+    </>
   );
 }
