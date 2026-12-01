@@ -1,11 +1,9 @@
-import { Link } from "react-router-dom";
+import React from 'react'
 
-export default function NotFound() {
+const NotFound = () => {
   return (
-    <section>
-      <h1>Page not found</h1>
-      <p>The route you requested does not exist.</p>
-      <Link to="/">Return home</Link>
-    </section>
-  );
+    <div>NotFound</div>
+  )
 }
+
+export default NotFound
