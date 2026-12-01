@@ -1,16 +1,13 @@
-import { Link } from "react-router-dom";
+import { Card } from "../components/ui/Card";
 
 export default function Home() {
   return (
-    <section>
-      <h1>Frontend Lab</h1>
-      <p>React components, routing, hooks, and context.</p>
-      <p>
-        <Link to="/users">View users</Link>
-      </p>
-      <p>
-        <Link to="/login">Login</Link>
-      </p>
+    <section className="space-y-6">
+      <h1 className="text-4xl font-bold tracking-tight">Frontend Lab</h1>
+
+      <Card>
+        <p className="text-muted">Welcome home.</p>
+      </Card>
     </section>
   );
 }
