@@ -1,5 +1,5 @@
 const BASE =
-  import.meta.env.VITE_API_URL ?? "https://jsonplaceholder.typicode.com";
+  import.meta.env.VITE_API_URL ?? "https://jsonplachgsjdfsdjkhr.typicode.com";
 
 async function request(path, options = {}) {
   const response = await fetch(`${BASE}${path}`, {
