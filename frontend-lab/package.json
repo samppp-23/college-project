@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check:bundle": "node scripts/check-bundle-budget.js"
   },
   "dependencies": {
     "@tanstack/react-query": "^5.108.4",
@@ -19,6 +20,7 @@
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-react": "^6.3.0",
+    "rollup-plugin-visualizer": "^7.3.0",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0"
   }
